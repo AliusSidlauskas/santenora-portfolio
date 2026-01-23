@@ -1,8 +1,9 @@
 {
-  "/_error": "pages/_error.js",
   "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
+  "/": "pages/index.js",
   "/services": "pages/services.js",
-  "/gallery": "pages/gallery.js",
-  "/contacts": "pages/contacts.js"
+  "/contacts": "pages/contacts.js",
+  "/gallery": "pages/gallery.js"
 }
