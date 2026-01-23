@@ -1,8 +1,6 @@
 import React from 'react'
 import ServiceCard from '../ServiceCard/ServiceCard'
 import styles from './ServiceCardWrapper.module.css'
-import shop from '../../pages/shop/index'
-import services from '../../pages/services/index'
 
 const serviceCards = [
     {
