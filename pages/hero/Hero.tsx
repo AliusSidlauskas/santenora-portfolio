@@ -1,4 +1,4 @@
-import React, {} from "react";
+import {} from "react";
 import styles from "./Hero.module.css";
 import PageTemplate from "../../components/PageTemplate/PageTemplate";
 import ServiceCardWrapper from "../../components/ServiceCardWrapper/ServiceCardWrapper";

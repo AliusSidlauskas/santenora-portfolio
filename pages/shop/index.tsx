@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import fs from 'fs'
 import path from 'path'
 import styles from './shop.module.css'

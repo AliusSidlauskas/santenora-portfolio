@@ -1,4 +1,3 @@
-import React from "react";
 import styles from "./services.module.css";
 import PageTemplate from "../../components/PageTemplate/PageTemplate";
 
