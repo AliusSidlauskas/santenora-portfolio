@@ -102,6 +102,7 @@
     transition: right 0.4s ease;
     box-shadow: 0 0 55px rgba(0, 0, 0, 0.3);
     box-sizing: border-box;
+     z-index: 9999;
   }
 
   .mobileMenuOpen {
